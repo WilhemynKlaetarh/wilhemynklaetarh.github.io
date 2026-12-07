@@ -55,8 +55,21 @@ the content.
 
 ## Third-party resources
 
+<!--
 Third-party resources, where applicable, are
 credited on the relevant pages.
+-->
+
+The interactive nuclear reactor map uses:
+
+- [Leaflet](https://leafletjs.com/):
+  open-source interactive mapping library.
+- [OpenStreetMap](https://www.openstreetmap.org/):
+  geographical data and base map.
+- [UNPKG](https://unpkg.com/):
+  distribution of the Leaflet library.
+- [Cloudflare R2](https://developers.cloudflare.com/r2/):
+  hosting of electricity generation data.
 
 The rights of their respective authors and
 copyright holders remain applicable.

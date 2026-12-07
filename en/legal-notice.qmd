@@ -40,3 +40,16 @@ Some embedded third-party content may require cookies
 or other tracking technologies. Where required by law,
 their use will be subject to visitors' prior consent.
 
+Viewing the interactive nuclear reactor map involves
+requests to third-party services: UNPKG, OpenStreetMap
+and Cloudflare R2.
+
+These services may receive technical information,
+including the visitor's IP address, necessary for
+the provision of their services.
+
+For further information, please refer to the following
+privacy policies:
+
+- [OpenStreetMap Foundation](https://osmfoundation.org/wiki/Privacy_Policy).
+- [Cloudflare](https://www.cloudflare.com/privacypolicy/).

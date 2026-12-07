@@ -55,8 +55,21 @@ accordée par cette page.
 
 ## Ressources externes
 
+<!--
 Les éventuelles ressources provenant de tiers
 sont créditées dans les pages correspondantes.
+-->
+
+La carte interactive des réacteurs nucléaires utilise :
+
+- [Leaflet](https://leafletjs.com/) :
+  bibliothèque libre de cartographie interactive.
+- [OpenStreetMap](https://www.openstreetmap.org/) :
+  données et fond cartographiques.
+- [UNPKG](https://unpkg.com/) :
+  distribution de la bibliothèque Leaflet.
+- [Cloudflare R2](https://developers.cloudflare.com/r2/) :
+  hébergement des données de production électrique.
 
 Les droits de leurs auteurs et titulaires
 restent applicables.

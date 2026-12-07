@@ -35,3 +35,17 @@ L'éditeur n'utilise pas de cookies publicitaires ni d'outil de suivi d'audience
 GitHub Pages enregistre les adresses IP des visiteurs à des fins de sécurité. Pour plus d'informations, consulter la [politique de confidentialité de GitHub](https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement).
 
 Certains contenus externes pourront nécessiter des cookies ou autres traceurs. Leur utilisation sera, lorsque la réglementation l'exige, soumise au consentement préalable des visiteurs.
+
+La consultation de la carte interactive des réacteurs
+nucléaires entraîne des requêtes vers des services tiers :
+UNPKG, OpenStreetMap et Cloudflare R2.
+
+Ces services peuvent recevoir des informations techniques,
+notamment l'adresse IP du visiteur, nécessaires à la
+fourniture de leurs services.
+
+Pour plus d'informations, consulter les politiques
+de confidentialité suivantes :
+
+- [OpenStreetMap Foundation](https://osmfoundation.org/wiki/Privacy_Policy).
+- [Cloudflare](https://www.cloudflare.com/privacypolicy/).
