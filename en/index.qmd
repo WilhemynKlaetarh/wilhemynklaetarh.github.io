@@ -11,7 +11,7 @@ listing:
     - "creation/articles"
     - "journal/posts"
   type: default
-  sort: "date desc"
+  sort: "date-modified desc"
   max-items: 4
   sort-ui: false
   filter-ui: false
