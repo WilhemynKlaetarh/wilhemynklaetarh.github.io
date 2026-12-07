@@ -79,30 +79,3 @@ resources:
 <script src="carte-reacteurs.js"></script>
 ```
 
-<!-- Tu peux poursuivre ici avec les parties matérielles, électroniques, etc. -->
-
-<div id="parc-info">Chargement des données du parc...</div>
-
-<script>
-fetch("https://pub-370de0d65aff447c8c28c325cda16e86.r2.dev/parc.json")
-    .then(response => {
-        if (!response.ok) throw new Error("Erreur HTTP");
-        return response.json();
-    })
-    .then(data => {
-        const reactors = Object.values(data.reactors);
-        const total = reactors.reduce(
-            (sum, reactor) => sum + reactor.power_mw, 0
-        );
-
-        document.getElementById("parc-info").textContent =
-            `${reactors.length} réacteurs — ` +
-            `${total.toFixed(1)} MW (simulation)`;
-    })
-    .catch(error => {
-        document.getElementById("parc-info").textContent =
-            "Impossible de récupérer les données";
-        console.error(error);
-    });
-</script>
-
