@@ -22,7 +22,7 @@ resources:
 
 ::: {.g-col-12 .g-col-md-4 .feature-card}
 
-### [Impression 3D](notes/carte-reacteurs-impression-3D.qmd)
+### [Impression 3D](notes/carte-reacteurs-impression-3d.qmd)
 
 :::
 
