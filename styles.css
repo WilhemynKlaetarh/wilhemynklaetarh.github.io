@@ -44,29 +44,6 @@ main a:not(.btn):hover {
     margin-bottom: 2rem;
 }
 
-.feature-card {
-    background-color: #ffffff;
-    border: 1px solid var(--gris-clair);
-    border-radius: 12px;
-    padding: 1.5rem;
-    height: 100%;
-    transition: border-color 0.2s, box-shadow 0.2s;
-}
-
-.feature-card:hover {
-    border-color: var(--accent);
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
-}
-
-.feature-card h3 {
-    margin-top: 0;
-}
-
-.feature-card h3 a {
-    text-decoration: none;
-}
-
-
 /* Page d'accueil */
 
 .home-content {
@@ -98,21 +75,23 @@ main a:not(.btn):hover {
     margin-bottom: 1.5rem;
 }
 
-/* Cartes */
+/* Cartes de la page d'acceuil */
 
 .feature-card {
+	background: white;
     border: 1px solid #dce8e6;
     border-radius: 12px;
     padding: 1.5rem;
-    background: white;
-    transition: transform 0.2s ease,
-                border-color 0.2s ease,
-                box-shadow 0.2s ease;
+
+    transition: 
+		transform 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
 }
 
 .feature-card:hover {
     transform: translateY(-4px);
-    border-color: #008180;
+    border-color: var(--accent);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
 }
 
@@ -123,10 +102,6 @@ main a:not(.btn):hover {
 .feature-card h3 a {
     text-decoration: none;
 }
-
-/* html:lang(en) .navbar {
-    background-color: #003366 !important;
-} */
 
 
 /* Lien source caché dans les articles */
@@ -158,13 +133,8 @@ main a:not(.btn):hover {
     color: white !important;
 }
 
-/* Couleur différente suivant la langue */
-html:lang(fr) .navbar {
-    background-color: #008180 !important;
-}
-
-html:lang(en) .navbar {
-    background-color: #003366 !important;
+.navbar {
+	background-color: var(--accent) !important;
 }
 
 /* Exposant du titre */
