@@ -3,20 +3,21 @@ title: "Latest posts"
 lang: en
 toc: false
 
-listing:
-  contents:
-    - "exploration/articles"
-    - "workshop/notes"
-    - "creation/articles"
-    - "journal/posts"
-  type: default
-  sort: "date-modified desc"
-  categories: true
-  page-size: 15
-  sort-ui: false
+#listing:
+#  contents:
+#    - "exploration/articles"
+#    - "workshop/notes"
+#    - "creation/articles"
+#    - "journal/posts"
+#  type: default
+#  sort: "date-modified desc"
+#  categories: true
+#  page-size: 15
+#  sort-ui: false
 ---
 
 ::: {.translation-source}
 [Français](../actualites.qmd)
 :::
 
+*No articles available in English yet.*

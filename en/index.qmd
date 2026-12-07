@@ -3,18 +3,18 @@ title: "Dr. Wilhemÿn's universe"
 page-layout: full
 toc: false
 
-listing:
-  id: recent-posts
-  contents:
-    - "exploration/articles"
-    - "workshop/notes"
-    - "creation/articles"
-    - "journal/posts"
-  type: default
-  sort: "date-modified desc"
-  max-items: 4
-  sort-ui: false
-  filter-ui: false
+#listing:
+#  id: recent-posts
+#  contents:
+#    - "exploration/articles"
+#    - "workshop/notes"
+#    - "creation/articles"
+#    - "journal/posts"
+#  type: default
+#  sort: "date-modified desc"
+#  max-items: 4
+#  sort-ui: false
+#  filter-ui: false
 ---
 
 ::: {.translation-source}
@@ -99,8 +99,10 @@ All publications on the website.
 
 ## Latest posts and updates
 
+<!--
 ::: {#recent-posts}
 :::
+-->
 
 [View all articles](latest.qmd)
 
