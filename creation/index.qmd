@@ -3,6 +3,10 @@ title: "Création"
 toc: false
 ---
 
+::: {.translation-source}
+[English](../en/creation/index.qmd)
+:::
+
 TODO
 
 [Présentation de la rubrique]

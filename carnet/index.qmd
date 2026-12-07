@@ -3,6 +3,10 @@ title: "Carnet"
 toc: false
 ---
 
+::: {.translation-source}
+[English](../en/journal/index.qmd)
+:::
+
 TODO
 
 [Présentation du carnet]

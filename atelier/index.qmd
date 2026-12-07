@@ -21,6 +21,10 @@ listing:
     filter-ui: false
 ---
 
+::: {.translation-source}
+[English](../en/workshop/index.qmd)
+:::
+
 ## L'atelier
 
 Bienvenue dans mon atelier !

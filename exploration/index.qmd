@@ -3,6 +3,10 @@ title: "Exploration"
 toc: false
 ---
 
+::: {.translation-source}
+[English](../en/exploration/index.qmd)
+:::
+
 TODO
 
 [Texte de présentation de la rubrique]
