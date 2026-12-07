@@ -1,0 +1,99 @@
+---
+title: "D^r^ Louiliam Clot"
+lang: fr
+page-layout: full
+toc: false
+
+about:
+  template: solana
+  id: presentation
+  image-width: 13em
+  image-shape: rounded
+  # image: ../images/portrait.jpg
+
+  # À activer lorsque les liens seront prêts :
+  # links:
+  #   - icon: github
+  #     text: GitHub
+  #     href: https://github.com/IDENTIFIANT
+
+bibliography: ../references/publications.bib
+nocite: |
+  @*
+---
+
+::: {.translation-source}
+[English](../en/research/index.qmd)
+:::
+
+::: {#presentation}
+
+**[Fonction actuelle]**
+
+*[Laboratoire et organisme de rattachement]*
+
+[Quelques lignes de présentation académique :
+domaines de recherche, activités principales,
+approche scientifique, etc.]
+
+:::
+
+:::: {.cv-content}
+
+## Domaines de recherche
+
+[Présentation des principales thématiques
+scientifiques.]
+
+## Parcours
+
+::: {.cv-entry}
+
+**[Année – aujourd'hui] — [Fonction]**
+
+[Établissement ou laboratoire]
+
+[Description éventuelle.]
+
+:::
+
+::: {.cv-entry}
+
+**[Année – année] — [Diplôme ou fonction]**
+
+[Établissement]
+
+[Description éventuelle.]
+
+:::
+
+## Publications scientifiques
+
+[Liste des articles publiés, avec références
+bibliographiques, DOI et liens vers les versions
+accessibles.]
+
+[Télécharger la bibliographie BibTeX](../references/publications.bib){.btn .btn-outline-primary download="publications.bib"}
+
+::: {#refs}
+:::
+
+## Communications scientifiques
+
+[Conférences, présentations orales, posters...]
+
+## Projets et collaborations
+
+[Projets scientifiques, collaborations et
+responsabilités.]
+
+## Enseignement et encadrement
+
+[Activités à compléter si souhaité.]
+
+## CV complet
+
+[Éventuel lien de téléchargement vers un CV PDF.]
+
+::::
+

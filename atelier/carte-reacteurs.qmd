@@ -1,0 +1,108 @@
+---
+title: "Carte des réacteurs"
+toc: false
+page-layout: full
+date: 2026-11-16
+date-modified: 2026-11-16
+description: "Carte lumineuse des réacteurs nucléaires français"
+image: ../images/carte-reacteurs.jpeg
+
+format:
+  html:
+    css: carte-reacteurs.css
+    include-in-header:
+      - text: |
+          <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+resources:
+  - carte-reacteurs.js
+---
+
+
+:::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .feature-card}
+
+### [Impression 3D](notes/carte-reacteurs-impression-3D.qmd)
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .feature-card}
+
+### [Électronique](notes/carte-reacteurs-electronique.qmd)
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .feature-card}
+
+### [Programmation](notes/carte-reacteurs-programmation.qmd)
+
+:::
+
+::::
+
+```{=html}
+<section class="parc-widget" id="parc-widget" aria-label="Carte interactive des réacteurs nucléaires français">
+  <div class="parc-dashboard">
+    <div class="parc-stat">
+      <span class="parc-stat-label">Puissance électrique totale</span>
+      <strong id="parc-total">— MW</strong>
+      <span id="parc-nb" class="parc-stat-detail">Chargement des réacteurs…</span>
+    </div>
+    <div class="parc-stat">
+      <span class="parc-stat-label">Période de mesure</span>
+      <strong id="parc-date">—</strong>
+      <span id="parc-generated" class="parc-stat-detail"></span>
+    </div>
+  </div>
+
+  <div class="parc-map-wrap">
+    <div id="parc-map" role="region" aria-label="Carte de France interactive, réacteurs et états de production"></div>
+    <span id="parc-demo" class="parc-demo" hidden>DONNÉES FICTIVES · DÉMONSTRATION</span>
+  </div>
+
+  <p id="parc-message" class="parc-message" role="status" aria-live="polite">Chargement du fichier JSON…</p>
+
+  <div class="parc-legend" aria-label="Légende des huit états">
+    <div><span class="parc-led led-nominal"></span> Nominal</div>
+    <div><span class="parc-led led-stopped"></span> Arrêt</div>
+    <div><span class="parc-led led-reduced"></span> Capacité réduite</div>
+    <div><span class="parc-led led-climate-stop"></span> Arrêt climatique</div>
+    <div><span class="parc-led led-increase"></span> Forte hausse</div>
+    <div><span class="parc-led led-increase-reduced"></span> Hausse, capacité réduite</div>
+    <div><span class="parc-led led-decrease"></span> Forte baisse</div>
+    <div><span class="parc-led led-decrease-reduced"></span> Baisse, capacité réduite</div>
+  </div>
+  <p class="parc-caption">Un point par réacteur. Survole ou sélectionne un point pour voir sa puissance. Un point délavé et entouré de tirets indique un état ancien. Les clignotements sont désactivés si ton système demande la réduction des animations.</p>
+</section>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+<script src="carte-reacteurs.js"></script>
+```
+
+<!-- Tu peux poursuivre ici avec les parties matérielles, électroniques, etc. -->
+
+<div id="parc-info">Chargement des données du parc...</div>
+
+<script>
+fetch("https://pub-370de0d65aff447c8c28c325cda16e86.r2.dev/parc.json")
+    .then(response => {
+        if (!response.ok) throw new Error("Erreur HTTP");
+        return response.json();
+    })
+    .then(data => {
+        const reactors = Object.values(data.reactors);
+        const total = reactors.reduce(
+            (sum, reactor) => sum + reactor.power_mw, 0
+        );
+
+        document.getElementById("parc-info").textContent =
+            `${reactors.length} réacteurs — ` +
+            `${total.toFixed(1)} MW (simulation)`;
+    })
+    .catch(error => {
+        document.getElementById("parc-info").textContent =
+            "Impossible de récupérer les données";
+        console.error(error);
+    });
+</script>
+

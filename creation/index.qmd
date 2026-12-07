@@ -1,0 +1,21 @@
+---
+title: "Création"
+toc: false
+---
+
+TODO
+
+[Présentation de la rubrique]
+
+## Musique
+
+[Compositions et projets musicaux]
+
+## Langues construites
+
+[Présentation des langues et des univers]
+
+## Autres créations
+
+[Écrits, illustrations et autres réalisations]
+

@@ -1,0 +1,52 @@
+project:
+  type: website
+  resources:
+    - references/**
+
+website:
+  title: "Dr Wilhemÿn"
+  navbar:
+    background: "#008180"
+    foreground: "#FFFFFF"
+    left:
+      - text: "Recherche"
+        href: recherche/index.qmd
+      - text: "Exploration"
+        href: exploration/index.qmd
+      - text: "Carnet"
+        href: carnet/index.qmd
+      - text: "Atelier"
+        href: atelier/index.qmd
+      - text: "Création"
+        href: creation/index.qmd
+      - text: "Voir tout"
+        href: actualites.qmd
+    right:
+      - text: "LANGUE-TEST"
+        href: index.qmd
+  page-footer:
+    border: true
+    left: "© 2026 D^r^ Louiliam Clot"
+    right:
+      - text: "Crédits"
+        href: credits.qmd
+      - text: "Mentions légales"
+        href: mentions-legales.qmd
+      - text: 'GitHub <i class="bi bi-box-arrow-up-right"></i>' 
+        href: https://github.com/WilhemynKlaetarh/WilhemynKlaetarh.github.io
+        target: _blank
+        rel: noopener
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    page-layout: full
+    include-after-body: 
+      - _includes/language-switch.html
+      - _includes/navbar-i18n.html
+      - _includes/footer-i18n.html
+    toc: true
+
+lang: fr
+

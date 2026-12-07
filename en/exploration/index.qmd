@@ -1,0 +1,10 @@
+---
+title: "Exploration"
+toc: false
+---
+
+::: {.translation-source}
+[Français](../../exploration/index.qmd)
+:::
+
+This section is under construction.

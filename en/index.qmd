@@ -1,0 +1,107 @@
+---
+title: "Dr. Wilhemÿn's universe"
+page-layout: full
+toc: false
+
+listing:
+  id: recent-posts
+  contents:
+    - "exploration/articles"
+    - "workshop/notes"
+    - "creation/articles"
+    - "journal/posts"
+  type: default
+  sort: "date desc"
+  max-items: 4
+  sort-ui: false
+  filter-ui: false
+---
+
+::: {.translation-source}
+[Français](../index.qmd)
+:::
+
+:::: {.home-content}
+
+:::: {.grid .hero}
+
+::: {.g-col-12 .g-col-md-7}
+
+::: {.intro}
+
+Website presentation.
+
+:::
+
+:::
+
+::: {.g-col-12 .g-col-md-5 .hero-photo}
+
+![](../images/benita.jpeg){fig-alt="Benita" width=100%}
+
+:::
+
+::::
+
+## Explore {.section-heading}
+
+:::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .feature-card}
+
+### [Research](research/index.qmd)
+
+Academic background, research and scientific publications.
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .feature-card}
+
+### [Exploration](exploration/index.qmd)
+
+Exploration, popular science, articles and interactive simulations.
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .feature-card}
+
+### [Journal](journal/index.qmd)
+
+Thoughts, experiences and personal posts.
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .feature-card}
+
+### [Workshop](workshop/index.qmd)
+
+Electronics, DIY and making.
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .feature-card}
+
+### [Creation](creation/index.qmd)
+
+Music, fiction and constructed languages.
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .feature-card}
+
+### [See all](latest.qmd)
+
+All publications on the website.
+
+:::
+
+::::
+
+## Latest posts and updates
+
+::: {#recent-posts}
+:::
+
+[View all articles](latest.qmd)
+
+::::

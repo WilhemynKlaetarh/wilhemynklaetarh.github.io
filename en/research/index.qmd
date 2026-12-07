@@ -1,0 +1,10 @@
+---
+title: "Research"
+toc: false
+---
+
+::: {.translation-source}
+[Français](../../recherche/index.qmd)
+:::
+
+This section is under construction.

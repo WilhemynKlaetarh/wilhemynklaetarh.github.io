@@ -1,0 +1,37 @@
+---
+title: "Mentions légales"
+lang: fr
+toc: true
+page-layout: article
+---
+
+::: {.translation-source}
+[English](en/legal-notice.qmd)
+:::
+
+## Édition du site
+
+Ce site personnel est édité et maintenu par D^r^ Louiliam Clot,
+à titre non professionnel.
+
+## Hébergement
+
+Le site est hébergé par GitHub Pages,
+un service proposé par GitHub, Inc.
+
+
+88 Colin P. Kelly Jr. Street
+
+San Francisco, CA 94107 – États-Unis
+
+Téléphone : +1 (415) 448-6673
+
+Site web : [https://github.com/](https://github.com/)
+
+## Données personnelles et cookies
+
+L'éditeur n'utilise pas de cookies publicitaires ni d'outil de suivi d'audience.
+
+GitHub Pages enregistre les adresses IP des visiteurs à des fins de sécurité. Pour plus d'informations, consulter la [politique de confidentialité de GitHub](https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement).
+
+Certains contenus externes pourront nécessiter des cookies ou autres traceurs. Leur utilisation sera, lorsque la réglementation l'exige, soumise au consentement préalable des visiteurs.

@@ -1,0 +1,55 @@
+
+<script>
+const english = document.documentElement.lang
+	.toLowerCase().startsWith("en");
+
+const title = document.querySelector(
+    "#quarto-header .navbar-brand .navbar-title"
+);
+
+if (title) {
+    title.innerHTML = english
+        ? "Dr. Wilhemÿn"
+        : "D<sup>r</sup> Wilhemÿn";
+        //: "Dʳ Wilhemÿn";
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+
+	const button = Array.from(
+    	document.querySelectorAll("nav.navbar a")
+	).find(a => a.textContent.trim() === "LANGUE-TEST");
+
+    //const button = document.querySelector(
+    //    'a[aria-label="language-switch"]'
+    //);
+
+    const source = document.querySelector(
+        ".translation-source a"
+    );
+
+    if (!button) {
+        console.warn("Bouton de langue introuvable");
+        return;
+    }
+
+    if (!source) {
+        button.style.display = "none";
+        return;
+    }
+
+
+    button.href = source.href;
+    //button.textContent = english ? "← FR" : "EN →";
+    button.textContent = english ? "← 🇫🇷" : "🇬🇧 →";
+    button.classList.add("language-switch");
+
+    button.setAttribute(
+        "aria-label",
+        english
+            ? "Voir en français"
+            : "Read in English"
+    );
+});
+</script>
+

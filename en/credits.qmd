@@ -1,0 +1,63 @@
+---
+title: "Credits"
+lang: en
+toc: true
+page-layout: article
+---
+
+::: {.translation-source}
+[Français](../credits.qmd)
+:::
+
+## About this website
+
+This personal website is created and maintained
+by Dr. Louiliam Clot.
+
+It brings together scientific work, articles,
+personal projects and various creative works.
+
+## Tools and technologies
+
+This website is built using open-source software
+and open technologies:
+
+- [Quarto](https://quarto.org/):
+  website generation from Markdown.
+- [GitHub Pages](https://pages.github.com/):
+  website hosting.
+- [Shinylive](https://shiny.posit.co/py/docs/shinylive.html):
+  interactive Python simulations.
+- [Python](https://www.python.org/):
+  numerical model development.
+
+The website source code is available on
+[GitHub](https://github.com/WilhemynKlaetarh/wilhemynklaetarh.github.io).
+
+## Development assistance
+
+[ChatGPT](https://chatgpt.com/) (OpenAI, GPT-6) was used as a technical assistant for the website's initial architecture, Quarto configuration, implementation of certain features and debugging, as well as drafting a few utility pages, including the credits and legal notice.
+
+Scientific content, personal posts and other editorial texts are written by the author.
+
+## Licenses and reuse
+
+This website contains different types of content,
+including text, photographs, software, 3D models
+and scientific documents.
+
+Reuse conditions are specified on individual
+project pages or in their respective repositories.
+
+Unless an explicit license is provided, this
+page does not grant general permission to reuse
+the content.
+
+## Third-party resources
+
+Third-party resources, where applicable, are
+credited on the relevant pages.
+
+The rights of their respective authors and
+copyright holders remain applicable.
+

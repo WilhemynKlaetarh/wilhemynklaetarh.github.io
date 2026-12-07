@@ -1,0 +1,36 @@
+---
+title: "Les bricolages de Loulou"
+toc: false
+
+listing:
+  - id: projets
+    contents:
+      - "carte-reacteurs.qmd"
+    type: grid
+    grid-columns: 3
+    fields: [image, title, description]
+    sort-ui: false
+    filter-ui: false
+
+  - id: realisations
+    contents: notes/
+    type: grid
+    grid-columns: 3
+    fields: [image, title, description]
+    sort-ui: false
+    filter-ui: false
+---
+
+## L'atelier
+
+Bienvenue dans mon atelier !
+
+## Mes projets principaux
+
+::: {#projets}
+:::
+
+## Réalisations diverses
+
+::: {#realisations}
+:::

@@ -1,0 +1,63 @@
+---
+title: "Crédits"
+lang: fr
+toc: true
+page-layout: article
+---
+
+::: {.translation-source}
+[English](en/credits.qmd)
+:::
+
+## À propos de ce site
+
+Ce site personnel est conçu et maintenu par D^r^ Louiliam Clot.
+
+Il rassemble des travaux scientifiques, des articles,
+des projets personnels et diverses créations.
+
+## Outils et technologies
+
+Ce site est réalisé à l'aide de logiciels libres
+et de technologies ouvertes :
+
+- [Quarto](https://quarto.org/) :
+  génération du site à partir de Markdown.
+- [GitHub Pages](https://pages.github.com/) :
+  hébergement du site.
+- [Shinylive](https://shiny.posit.co/py/docs/shinylive.html) :
+  exécution de simulations Python interactives.
+- [Python](https://www.python.org/) :
+  développement des modèles numériques.
+
+Le code source du site est disponible sur
+[GitHub](https://github.com/WilhemynKlaetarh/wilhemynklaetarh.github.io).
+
+## Assistance à la réalisation
+
+[ChatGPT](https://chatgpt.com/) (OpenAI, GPT-6) a été utilisé comme assistant technique pour la conception de la structure initiale du site, la configuration de Quarto, l'implémentation de certaines fonctionnalités et le débogage, ainsi que pour la préparation de quelques pages utilitaires, notamment les crédits et les mentions légales.
+
+Les contenus scientifiques, les billets personnels et les autres textes éditoriaux sont rédigés par l'auteur.
+
+## Licences et réutilisation
+
+Ce site contient différents types de contenus :
+textes, photographies, programmes informatiques,
+modèles 3D et documents scientifiques.
+
+Les conditions de réutilisation sont précisées
+dans les pages des projets ou dans leurs dépôts
+de code respectifs.
+
+En l'absence d'une licence explicite, aucune
+autorisation générale de réutilisation n'est
+accordée par cette page.
+
+## Ressources externes
+
+Les éventuelles ressources provenant de tiers
+sont créditées dans les pages correspondantes.
+
+Les droits de leurs auteurs et titulaires
+restent applicables.
+

@@ -1,0 +1,22 @@
+---
+title: "Derniers articles"
+lang: fr
+toc: false
+
+listing:
+  contents:
+    - "exploration/articles"
+    - "atelier/notes"
+    - "creation/articles"
+    - "carnet/billets"
+  type: default
+  sort: "date-modified desc"
+  categories: true
+  page-size: 15
+  sort-ui: false
+---
+
+::: {.translation-source}
+[English](en/latest.qmd)
+:::
+

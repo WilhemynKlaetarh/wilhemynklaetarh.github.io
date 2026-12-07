@@ -1,0 +1,10 @@
+---
+title: "Journal"
+toc: false
+---
+
+::: {.translation-source}
+[Français](../../carnet/index.qmd)
+:::
+
+This section is under construction.

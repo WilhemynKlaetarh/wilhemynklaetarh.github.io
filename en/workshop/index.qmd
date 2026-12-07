@@ -1,0 +1,10 @@
+---
+title: "Workshop"
+toc: false
+---
+
+::: {.translation-source}
+[Français](../../atelier/index.qmd)
+:::
+
+This section is under construction.

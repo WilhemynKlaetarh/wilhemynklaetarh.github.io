@@ -1,0 +1,107 @@
+---
+title: "L'univers de D^r^ Wilhemÿn"
+page-layout: full
+toc: false
+
+listing:
+  id: recent-posts
+  contents:
+    - "exploration/articles"
+    - "atelier/notes"
+    - "creation/articles"
+    - "carnet/billets"
+  type: default
+  sort: "date-modified desc"
+  max-items: 4
+  sort-ui: false
+  filter-ui: false
+---
+
+::: {.translation-source}
+[Engligh](./en/index.qmd)
+:::
+
+:::: {.home-content}
+
+:::: {.grid .hero}
+
+::: {.g-col-12 .g-col-md-7}
+
+::: {.intro}
+
+Présentation du site.
+
+:::
+
+:::
+
+::: {.g-col-12 .g-col-md-5 .hero-photo}
+
+![](images/benita.jpeg){fig-alt="Benita" width=100%}
+
+:::
+
+::::
+
+## Explorer {.section-heading}
+
+:::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .feature-card}
+
+### [Recherche](recherche/index.qmd)
+
+Parcours académique, travaux et publications scientifiques.
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .feature-card}
+
+### [Exploration](exploration/index.qmd)
+
+Exploration, vulgarisation, article et simulations interactives.
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .feature-card}
+
+### [Carnet](carnet/index.qmd)
+
+Réflexions, expériences et billets personnels.
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .feature-card}
+
+### [Atelier](atelier/index.qmd)
+
+Électronique, bricolage et fabrication.
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .feature-card}
+
+### [Création](creation/index.qmd)
+
+Musique, fiction et langues construites.
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .feature-card}
+
+### [Voir tout](actualites.qmd)
+
+Toutes les publications du site.
+
+:::
+
+::::
+
+## Dernières publications et mises à jour
+
+::: {#recent-posts}
+:::
+
+[Voir tous les articles](actualites.qmd)
+
+::::

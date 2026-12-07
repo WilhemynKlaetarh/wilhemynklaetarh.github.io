@@ -1,0 +1,57 @@
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const english = document.documentElement.lang
+        .toLowerCase().startsWith("en");
+
+    if (!english) return;
+
+    // Correspondance des rubriques FR / EN
+    const pages = [
+        ["Recherche",   "Research",    "en/research/index.html"],
+        ["Exploration", "Exploration", "en/exploration/index.html"],
+        ["Atelier",     "Workshop",    "en/workshop/index.html"],
+        ["Création",    "Creation",    "en/creation/index.html"],
+        ["Carnet",      "Journal",     "en/journal/index.html"],
+        ["Voir tout",   "View all",    "en/latest.html"]
+    ];
+
+    // Lien du titre du site : il pointe vers l'accueil
+    const brand = document.querySelector(
+        "nav.navbar a.navbar-brand"
+    );
+
+    // Retrouver la racine du site
+    const home = new URL(
+        brand?.getAttribute("href") || "/index.html",
+        window.location.href
+    );
+
+    // Sur les pages anglaises, le titre renvoie à /en/
+    if (brand) {
+        brand.href = new URL("en/index.html", home).href;
+    }
+
+    // Liens de navigation générés par Quarto
+    const links = document.querySelectorAll(
+        "nav.navbar a.nav-link"
+    );
+
+    for (const [fr, en, destination] of pages) {
+        for (const link of links) {
+
+            const label = link.querySelector(".menu-text");
+
+            if (!label || label.textContent.trim() !== fr) {
+                continue;
+            }
+
+            label.textContent = en;
+            link.href = new URL(destination, home).href;
+            break;
+        }
+    }
+});
+</script>
+

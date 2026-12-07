@@ -1,0 +1,44 @@
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const english = document.documentElement.lang
+        .toLowerCase().startsWith("en");
+
+    if (!english) return;
+
+	const copyright = document.querySelector(".nav-footer-left");
+
+	if (copyright) copyright.textContent = "© 2026 Dr. Louiliam Clot";
+
+    const footer = document.querySelector(".nav-footer");
+    if (!footer) return;
+
+    for (const link of footer.querySelectorAll("a[href]")) {
+
+        const path = new URL(link.href).pathname;
+
+        if (path.endsWith("/credits.html")) {
+            link.textContent = "Credits";
+            link.href = new URL(
+                "en/credits.html", link.href
+            ).href;
+        }
+
+        if (path.endsWith("/mentions-legales.html")) {
+            link.textContent = "Legal notice";
+            link.href = new URL(
+                "en/legal-notice.html", link.href
+            ).href;
+        }
+
+        if (link.getAttribute("aria-label") ===
+            "Code source GitHub") {
+            link.setAttribute(
+                "aria-label", "GitHub source code"
+            );
+        }
+    }
+});
+</script>
+

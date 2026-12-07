@@ -1,0 +1,42 @@
+---
+title: "Legal notice"
+lang: en
+toc: true
+page-layout: article
+---
+
+::: {.translation-source}
+[Français](../mentions-legales.qmd)
+:::
+
+## Website publisher
+
+This personal website is published and maintained by
+Dr. Louiliam Clot on a non-professional basis.
+
+## Hosting
+
+This website is hosted by GitHub Pages,
+a service provided by GitHub, Inc.
+
+88 Colin P. Kelly Jr. Street
+
+San Francisco, CA 94107 – United States
+
+Phone: +1 (415) 448-6673
+
+Website: [https://github.com/](https://github.com/)
+
+## Personal data and cookies
+
+The publisher does not use advertising cookies or
+website analytics tools.
+
+GitHub Pages logs visitors' IP addresses for security
+purposes. For more information, please refer to the
+[GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+Some embedded third-party content may require cookies
+or other tracking technologies. Where required by law,
+their use will be subject to visitors' prior consent.
+
