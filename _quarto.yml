@@ -22,8 +22,8 @@ website:
       - text: "Voir tout"
         href: actualites.qmd
     right:
-      - text: "LANGUE-TEST"
-        href: index.qmd
+      - text: "[English]{.language-switch-anchor}"
+        href: en/index.qmd
   page-footer:
     border: true
     left: "© 2026 D^r^ Louiliam Clot"

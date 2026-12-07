@@ -11,18 +11,13 @@ if (title) {
     title.innerHTML = english
         ? "Dr. Wilhemÿn"
         : "D<sup>r</sup> Wilhemÿn";
-        //: "Dʳ Wilhemÿn";
 }
 
 document.addEventListener("DOMContentLoaded", () => {
 
-	const button = Array.from(
-    	document.querySelectorAll("nav.navbar a")
-	).find(a => a.textContent.trim() === "LANGUE-TEST");
-
-    //const button = document.querySelector(
-    //    'a[aria-label="language-switch"]'
-    //);
+	const button = document.querySelector(
+    	"nav.navbar .language-switch-anchor"
+	)?.closest("a");
 
     const source = document.querySelector(
         ".translation-source a"
@@ -40,6 +35,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     button.href = source.href;
+	button.classList.remove("active");
+	button.removeAttribute("aria-current");
+	button.hreflang = english ? "fr" : "en";
     //button.textContent = english ? "← FR" : "EN →";
     button.textContent = english ? "← 🇫🇷" : "🇬🇧 →";
     button.classList.add("language-switch");
