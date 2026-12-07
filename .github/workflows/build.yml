@@ -1,0 +1,34 @@
+name: Build Quarto website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Install Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: "1.11.9"
+
+      - name: Render website
+        run: quarto render
+
+      - name: Upload rendered website
+        uses: actions/upload-artifact@v4
+        with:
+          name: website
+          path: _site/
+          retention-days: 7
+          if-no-files-found: error
+
