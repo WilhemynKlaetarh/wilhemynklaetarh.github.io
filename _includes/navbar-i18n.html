@@ -38,10 +38,21 @@ document.addEventListener("DOMContentLoaded", () => {
         "nav.navbar a.nav-link"
     );
 
+	function normalizePath(path) {
+    	return path
+        	.replace(/\/index\.html$/, "/")
+        	.replace(/\/$/, "");
+	}
+
     for (const [fr, en, destination] of pages) {
-		const sourcePath = new URL(fr, home).pathname;
+		const sourcePath = normalizePath(
+			new URL(fr, home).pathname
+		);
         for (const link of links) {
-			if (new URL(link.href).pathname !== sourcePath) {
+			const linkPath = normalizePath(
+				new URL(link.href).pathname
+			);
+			if (linkPath !== sourcePath) {
 				continue;
 			}
             const label = link.querySelector(".menu-text");
