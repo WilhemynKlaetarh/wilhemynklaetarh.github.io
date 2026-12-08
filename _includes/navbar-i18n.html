@@ -9,12 +9,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Correspondance des rubriques FR / EN
     const pages = [
-        ["Recherche",   "Research",    "en/research/index.html"],
-        ["Exploration", "Exploration", "en/exploration/index.html"],
-        ["Atelier",     "Workshop",    "en/workshop/index.html"],
-        ["Création",    "Creation",    "en/creation/index.html"],
-        ["Carnet",      "Journal",     "en/journal/index.html"],
-        ["Voir tout",   "View all",    "en/latest.html"]
+        ["recherche/index.html",   "Research",    "en/research/index.html"],
+        ["exploration/index.html", "Exploration", "en/exploration/index.html"],
+        ["atelier/index.html",     "Workshop",    "en/workshop/index.html"],
+        ["création/index.html",    "Creation",    "en/creation/index.html"],
+        ["carnet/index.html",      "Journal",     "en/journal/index.html"],
+        ["actualites.html",   	   "View all",    "en/latest.html"]
     ];
 
     // Lien du titre du site : il pointe vers l'accueil
@@ -39,15 +39,15 @@ document.addEventListener("DOMContentLoaded", () => {
     );
 
     for (const [fr, en, destination] of pages) {
+		const sourcePath = new URL(fr, home).pathname;
         for (const link of links) {
-
+			if (new URL(link.href).pathname !== sourcePath) {
+				continue;
+			}
             const label = link.querySelector(".menu-text");
-
-            if (!label || label.textContent.trim() !== fr) {
-                continue;
+            if (label) {
+                label.textContent = en;
             }
-
-            label.textContent = en;
             link.href = new URL(destination, home).href;
             break;
         }
