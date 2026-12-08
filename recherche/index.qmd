@@ -18,8 +18,11 @@ about:
   #     href: https://github.com/IDENTIFIANT
 
 bibliography: ../references/publications.bib
+csl: ../references/wilhemyn-cv.csl
 nocite: |
   @*
+include-after-body:
+  - ../_includes/bibliography-format.html
 ---
 
 ::: {.translation-source}
@@ -27,6 +30,7 @@ nocite: |
 :::
 
 ::: {#presentation}
+
 
 **[Fonction actuelle]**
 

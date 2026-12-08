@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl"
+       version="1.0"
+       class="in-text">
+
+  <info>
+    <title>Wilhemyn - Numeric</title>
+    <id>https://wilhemynklaetarh.github.io/references/wilhemyn.csl</id>
+    <category citation-format="numeric"/>
+    <updated>2026-12-08T00:00:00+00:00</updated>
+  </info>
+
+  <!-- Localisation française -->
+  <locale xml:lang="fr">
+    <terms>
+      <term name="et-al">et al.</term>
+    </terms>
+  </locale>
+
+  <!-- Auteurs -->
+  <macro name="author">
+    <names variable="author">
+      <name initialize-with=". "
+            delimiter=", "
+            and="text"/>
+      <et-al font-style="italic"/>
+      <substitute>
+        <names variable="editor"/>
+      </substitute>
+    </names>
+  </macro>
+
+  <!-- Titre -->
+  <macro name="title">
+    <text variable="title" font-style="italic"/>
+  </macro>
+
+  <!-- Année -->
+  <macro name="year">
+    <date variable="issued">
+      <date-part name="year"/>
+    </date>
+  </macro>
+
+  <!-- Informations de publication -->
+  <macro name="publication">
+    <choose>
+
+      <!-- Article scientifique -->
+      <if type="article-journal">
+        <group delimiter=", ">
+          <group delimiter=" ">
+            <text variable="container-title" form="short"/>
+            <text variable="volume" font-weight="bold"/>
+            <text variable="issue" prefix="(" suffix=")"/>
+          </group>
+          <group delimiter=" ">
+            <label variable="page" form="long"/>
+            <text variable="page"/>
+          </group>
+        </group>
+      </if>
+
+      <!-- Article de conférence -->
+      <else-if type="paper-conference">
+        <group delimiter=", ">
+          <text variable="container-title"/>
+          <text variable="volume" font-weight="bold"/>
+          <text variable="page"/>
+        </group>
+      </else-if>
+
+      <!-- Thèse et rapport -->
+      <else-if type="thesis report" match="any">
+        <group delimiter=", ">
+          <text variable="genre"/>
+          <text variable="publisher"/>
+          <text variable="number"/>
+        </group>
+      </else-if>
+
+      <!-- Autres documents -->
+      <else>
+        <group delimiter=", ">
+          <text variable="container-title"/>
+          <text variable="publisher"/>
+          <text variable="publisher-place"/>
+        </group>
+      </else>
+
+    </choose>
+  </macro>
+
+  <!-- Identifiant numérique -->
+  <macro name="identifier">
+    <group delimiter=" — ">
+      <text variable="DOI" prefix="doi : "/>
+      <text variable="URL"/>
+    </group>
+  </macro>
+
+  <!-- Citations dans le texte -->
+  <citation collapse="citation-number">
+    <layout prefix="[" suffix="]" delimiter=", ">
+      <text variable="citation-number"/>
+    </layout>
+  </citation>
+
+  <!-- Bibliographie -->
+  <bibliography et-al-min="11"
+                et-al-use-first="1"
+                entry-spacing="1">
+	<sort>
+  	  <key variable="issued" sort="descending"/>
+	</sort>
+
+    <layout suffix=".">
+
+      <group delimiter=". ">
+        <text macro="author"/>
+        <text macro="title"/>
+
+        <group delimiter=", ">
+          <text macro="publication"/>
+          <text macro="year"/>
+        </group>
+
+        <text macro="identifier"/>
+      </group>
+
+    </layout>
+
+  </bibliography>
+
+</style>
+

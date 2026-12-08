@@ -1,0 +1,114 @@
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const refs = document.querySelector("#refs");
+
+    if (!refs) return;
+
+    // ========================================
+    // Récupération des noeuds textuels
+    // ========================================
+
+    const walker = document.createTreeWalker(
+        refs,
+        NodeFilter.SHOW_TEXT
+    );
+
+    const nodes = [];
+
+    while (walker.nextNode()) {
+        nodes.push(walker.currentNode);
+    }
+
+    // ========================================
+    // Formatage des commandes LaTeX
+    // ========================================
+
+    for (const node of nodes) {
+
+        node.nodeValue = node.nodeValue
+            .replaceAll("\\ieme{}", "ᵉ")
+            .replaceAll("\\ier{}", "ᵉʳ")
+            .replaceAll("\\iere{}", "ʳᵉ");
+
+    }
+
+    // ========================================
+    // Mise en gras de mon nom
+    // ========================================
+
+    for (const node of nodes) {
+
+        // Ne pas modifier les titres en italique,
+        // les liens ou les textes déjà en gras.
+        if (node.parentElement.closest("a, em, i, strong, b")) {
+            continue;
+        }
+
+        const parts = node.nodeValue.split(
+            /\b(L\.\s*Clot|Louiliam\s+Clot)\b/g
+        );
+
+        if (parts.length === 1) continue;
+
+        const fragment = document.createDocumentFragment();
+
+        parts.forEach((part, i) => {
+
+            if (i % 2 === 1) {
+
+                const strong = document.createElement("strong");
+                strong.textContent = part;
+                fragment.appendChild(strong);
+
+            } else {
+
+                fragment.appendChild(
+                    document.createTextNode(part)
+                );
+
+            }
+
+        });
+
+        node.replaceWith(fragment);
+
+    }
+
+    // ========================================
+    // Formatage des liens externes
+    // ========================================
+
+    for (const link of refs.querySelectorAll("a")) {
+
+        const url = new URL(link.href);
+
+        const isDisplayedURL =
+            link.textContent.trim() === link.href ||
+            link.textContent.trim() === link.getAttribute("href");
+
+        if (!isDisplayedURL) continue;
+
+        const host = url.hostname.toLowerCase();
+
+        const isPDF = url.pathname
+            .toLowerCase().endsWith(".pdf");
+
+        const isHAL =
+            host === "hal.science" ||
+            host.endsWith(".hal.science") ||
+            host === "archives-ouvertes.fr" ||
+            host.endsWith(".archives-ouvertes.fr");
+
+        if (isPDF) {
+            link.textContent = "PDF";
+        } else if (isHAL) {
+            link.textContent = "HAL";
+        }
+
+    }
+
+});
+</script>
+
