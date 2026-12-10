@@ -77,5 +77,33 @@ resources:
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
 <script src="carte-reacteurs.js"></script>
+
+<label>
+    <input type="checkbox" id="reactor-animations" checked>
+    Activer les animations
+</label>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const checkbox = document.querySelector("#reactor-animations");
+
+    checkbox.checked = !window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    function updateAnimations() {
+        document.documentElement.classList.toggle(
+            "reactor-motion-paused",
+            !checkbox.checked
+        );
+    }
+
+    checkbox.addEventListener("change", updateAnimations);
+
+    updateAnimations();
+
+});
+</script>
 ```
 

@@ -263,3 +263,12 @@ main a:not(.btn):hover {
     }
 }
 
+/* ========================================
+   Accessibility
+   ======================================== */
+
+:focus-visible {
+    outline: 3px solid #202020;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px #ffffff;
+}

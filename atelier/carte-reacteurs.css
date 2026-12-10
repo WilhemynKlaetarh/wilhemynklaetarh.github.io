@@ -148,3 +148,11 @@
 @media (prefers-reduced-motion: reduce) {
   .parc-led { animation: none !important; }
 }
+
+/* Accessibility — pause animations */
+
+html.reactor-motion-paused *,
+html.reactor-motion-paused *::before,
+html.reactor-motion-paused *::after {
+    animation-play-state: paused !important;
+}

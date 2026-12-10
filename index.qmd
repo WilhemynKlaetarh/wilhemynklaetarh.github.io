@@ -29,7 +29,12 @@ listing:
 
 ::: {.intro}
 
-Présentation du site.
+Je suis un jeune chercheur autiste passionné d'à peu près tout, bonjour.
+Bienvenue dans ce petit coin d'internet me permettant de partager toutes ces passions.
+Vous y trouverez des articles sérieux, de la vulgarisation scientifique, des billets plus légers et même un peu de bricolage.
+La ligne éditoriale principale restant qu'il n'y aura pas de ligne éditoriale principale, je vous souhaite une bonne exploration !
+
+In theory, all articles will be translated in English.
 
 :::
 

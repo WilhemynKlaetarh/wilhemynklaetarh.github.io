@@ -112,6 +112,79 @@
     marker.bindPopup(popup);
   }
 
+  
+  function validateData(data) {
+
+    // Structure générale du fichier
+    if (!data || typeof data !== "object" ||
+        Array.isArray(data)) {
+      throw new Error("Structure JSON invalide");
+    }
+
+    if (data.version !== 1) {
+      throw new Error("Version JSON non prise en charge");
+    }
+
+    // Horodatages
+    for (const field of ["power_at", "generated_at"]) {
+      if (typeof data[field] !== "string" ||
+          !Number.isFinite(Date.parse(data[field]))) {
+        throw new Error(`Horodatage invalide : ${field}`);
+      }
+    }
+
+    // Indicateur de démonstration
+    if (typeof data.demo !== "boolean") {
+      throw new Error("Indicateur demo invalide");
+    }
+
+    // Liste des réacteurs
+    if (!data.reactors ||
+        typeof data.reactors !== "object" ||
+        Array.isArray(data.reactors)) {
+      throw new Error("Liste des réacteurs invalide");
+    }
+
+    const entries = Object.entries(data.reactors);
+
+    if (entries.length !== 57) {
+      throw new Error(
+        `Nombre de réacteurs incorrect : ${entries.length}/57`
+      );
+    }
+
+    // Vérification individuelle des réacteurs
+    for (const [name, reactor] of entries) {
+
+      if (!/\s+\d+$/.test(name) ||
+          !Object.hasOwn(SITES, siteName(name))) {
+        throw new Error(`Réacteur inconnu : ${name}`);
+      }
+
+      if (!reactor || typeof reactor !== "object" ||
+          Array.isArray(reactor)) {
+        throw new Error(`Données invalides pour ${name}`);
+      }
+
+      if (typeof reactor.state !== "string" ||
+          !Object.hasOwn(STATES, reactor.state)) {
+        throw new Error(`État invalide pour ${name}`);
+      }
+
+      if (typeof reactor.state_current !== "boolean") {
+        throw new Error(`Indicateur de fraîcheur invalide pour ${name}`);
+      }
+
+      if (!Number.isFinite(reactor.power_mw)) {
+        throw new Error(`Puissance invalide pour ${name}`);
+      }
+
+    }
+
+    return entries;
+  }
+
+
   async function init() {
     const mapEl = document.getElementById("parc-map");
     if (!mapEl) return;
@@ -137,19 +210,9 @@
     try {
       const response = await fetch(API_URL, { cache: "no-store" });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const data = await response.json();
-      if (data.version !== 1 || !data.reactors ||
-          typeof data.reactors !== "object") {
-        throw new Error("Format JSON inattendu");
-      }
 
-      const entries = Object.entries(data.reactors);
-      if (entries.length !== 57) {
-        throw new Error(`Il manque des réacteurs : ${entries.length}/57`);
-      }
-      if (entries.some(([, r]) => !Number.isFinite(r.power_mw))) {
-        throw new Error("Une puissance est absente ou invalide");
-      }
+	  const data = await response.json();
+	  const entries = validateData(data);
 
       const total = entries.reduce((sum, [, r]) => sum + r.power_mw, 0);
       document.getElementById("parc-total").textContent =
@@ -199,7 +262,39 @@
       message.classList.add("parc-message-error");
       console.error("Carte des réacteurs :", error);
     }
+	initAnimationControl();
   }
+
+  function initAnimationControl() {
+
+    const checkbox = document.getElementById("reactor-animations");
+
+    if (!checkbox) return;
+
+    checkbox.checked = !window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    function updateAnimations() {
+
+        const animations = document.getAnimations()
+            .filter(a => a.animationName?.startsWith("parc-"));
+
+        for (const animation of animations) {
+
+            if (checkbox.checked) {
+                animation.play();
+            } else {
+                animation.pause();
+            }
+
+        }
+    }
+
+    checkbox.addEventListener("change", updateAnimations);
+
+    updateAnimations();
+}
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init, { once: true });

@@ -48,6 +48,17 @@ document.addEventListener("DOMContentLoaded", () => {
             ? "Voir en français"
             : "Read in English"
     );
+
+	button.setAttribute(
+    "aria-label",
+    english
+        ? "Read this page in French"
+        : "Lire cette page en anglais"
+	);
+
+	button.title = english
+		? "Read this page in French"
+		: "Lire cette page en anglais";
 });
 </script>
 
