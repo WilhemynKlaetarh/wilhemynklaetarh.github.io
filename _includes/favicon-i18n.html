@@ -1,0 +1,17 @@
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const english = document.documentElement.lang
+        .toLowerCase().startsWith("en");
+
+    const favicon = document.querySelector('link[rel="icon"]');
+
+    if (!favicon) return;
+
+    favicon.href = favicon.href.replace(
+        /favicon-(fr|en)\.svg$/,
+        english ? "favicon-en.svg" : "favicon-fr.svg"
+    );
+
+});
+</script>

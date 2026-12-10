@@ -2,9 +2,15 @@ project:
   type: website
   resources:
     - references/**
+    - images/favicon-en.svg
 
 website:
   title: "Dr Wilhemÿn"
+  favicon: images/favicon-fr.svg
+  site-url: https://wilhemynklaetarh.github.io/
+  description: "Site personnel de Louiliam Clot"
+  open-graph: true
+  twitter-card: true
   navbar:
     background: "#008180"
     foreground: "#FFFFFF"
@@ -46,6 +52,7 @@ format:
       - _includes/language-switch.html
       - _includes/navbar-i18n.html
       - _includes/footer-i18n.html
+      - _includes/favicon-i18n.html
     toc: true
 
 lang: fr
