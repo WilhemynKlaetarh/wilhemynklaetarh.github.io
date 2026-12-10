@@ -34,7 +34,7 @@ Bienvenue dans ce petit coin d'internet me permettant de partager toutes ces pas
 Vous y trouverez des articles sérieux, de la vulgarisation scientifique, des billets plus légers et même un peu de bricolage.
 La ligne éditoriale principale restant qu'il n'y aura pas de ligne éditoriale principale, je vous souhaite une bonne exploration !
 
-In theory, all articles will be translated in English.
+In theory, all articles will be translated into English. One day.
 
 :::
 
@@ -64,7 +64,7 @@ Parcours académique, travaux et publications scientifiques.
 
 ### [Exploration](exploration/index.qmd)
 
-Exploration, vulgarisation, article et simulations interactives.
+Curiosités, vulgarisation scientifique et simulations interactives.
 
 :::
 

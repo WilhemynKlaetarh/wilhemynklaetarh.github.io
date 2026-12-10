@@ -29,7 +29,12 @@ toc: false
 
 ::: {.intro}
 
-Website presentation.
+I’m a young autistic researcher who’s passionate about just about everything – hello.
+Welcome to this little corner of the internet where I share all my passions.
+Here you’ll find serious articles, popular science pieces, lighter posts and even a bit of DIY.
+As the main editorial policy is that there won’t be a main editorial policy, I hope you'll enjoy exploring the site!
+
+In theory, all articles originally written in French will be translated into English. One day.
 
 :::
 
@@ -59,7 +64,7 @@ Academic background, research and scientific publications.
 
 ### [Exploration](exploration/index.qmd)
 
-Exploration, popular science, articles and interactive simulations.
+Curiosities, popular science and interactive simulations.
 
 :::
 
@@ -89,9 +94,9 @@ Music, fiction and constructed languages.
 
 ::: {.g-col-12 .g-col-md-4 .feature-card}
 
-### [See all](latest.qmd)
+### [View all](latest.qmd)
 
-All publications on the website.
+All posts on the website.
 
 :::
 
