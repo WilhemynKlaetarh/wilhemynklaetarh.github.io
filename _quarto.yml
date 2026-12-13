@@ -2,6 +2,7 @@ project:
   type: website
   resources:
     - references/**
+    - downloads/**
     - images/favicon-en.svg
 
 website:
