@@ -57,4 +57,9 @@ format:
     toc: true
 
 lang: fr
+mlgtraffic-credit: "Marc Le Gad — [MLGTraffic](http://www.mlgtraffic.net/index_fr.html) — [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/)."
+photos-credit: "Louiliam Clot — [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)."
+creation-credit: "Louiliam Clot — [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)."
 
+filters:
+  - _includes/image-credits.lua

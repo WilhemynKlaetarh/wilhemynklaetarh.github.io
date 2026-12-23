@@ -32,13 +32,15 @@ include-after-body:
 ::: {#presentation}
 
 
-**[Fonction actuelle]**
+**Chercheur postdoctoral**
 
-*[Laboratoire et organisme de rattachement]*
+*Équipe MSFR / LPSC / IN2P3 / CNRS*
 
-[Quelques lignes de présentation académique :
-domaines de recherche, activités principales,
-approche scientifique, etc.]
+Mes travaux de recherche s'articulent autour de la physique des réacteurs,
+de la simulation et la de modélisation de systèmes nucléaires,
+ainsi que des scénarios énergétiques et de déploiement de parcs électronucléaires.
+
+
 
 :::
 

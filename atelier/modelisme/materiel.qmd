@@ -1,0 +1,224 @@
+---
+title: "Mon matériel roulant"
+date: 2026-12-23
+date-modified: 2026-12-23
+description: "Présentation de ma collection de matériel roulant."
+categories:
+  - Modélisme
+lang: fr
+toc: true
+page-layout: full
+---
+
+## Ma collection actuelle
+
+### Locomotives
+
+:::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/BB22200_PC_EVI_R.gif){.mlgtraffic fig-alt="BB 22214"}
+
+#### BB 22214
+
+**Fabricant** : LS Models
+**Référence** :
+**Commande** : Analogique
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+::: {.stock-gallery .photos-by-nc}
+
+![](../../images/trains/IMG_3973.jpeg){.lightbox group="bb10004" fig-alt="Voir les photos de la BB 10004" loading="lazy"}
+
+:::
+
+![](../../images/trains/mlgtraffic/BB10004_R.gif){.mlgtraffic .nolightbox fig-alt="BB 10004"}
+
+#### BB 10004
+
+**Fabricant** : LS Models
+**Référence** : 
+**Commande** : Analogique
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/BB20011_R.gif){.mlgtraffic .nolightbox fig-alt="BB 20012"}
+
+#### BB 20012
+
+**Fabricant** : LS Models
+**Référence** : 
+**Commande** : Analogique
+
+:::
+
+::::
+
+### Voitures
+
+:::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/VU_T2BPBAuRA_B5uxh_R.gif){.mlgtraffic fig-alt="Voiture pilote AuRA"}
+![](../../images/trains/ABtu-2a.png){.mlgtraffic-adapted fig-alt="VTU AB AuRA"}
+![](../../images/trains/mlgtraffic/VTU_T2BIAuRA_B_R.gif){.mlgtraffic fig-alt="VTU B AuRA"}
+
+#### Voitures corail AuRA
+
+**Fabricant** : LS Models
+**Référence** :
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/UIC_ANI_B10cH_R.gif){.mlgtraffic fig-alt="Voiture croisière"}
+
+#### Voiture croisière
+
+**Fabricant** : R37
+**Référence** :
+**Autre** : Éclairage
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/VU_N_A9c_R.gif){.mlgtraffic fig-alt="Voiture couchette"}
+
+#### Voiture couchette VU A9c
+
+**Fabricant** : REE Model
+**Référence** :
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/VTU_T2BIRA2_AB_R.gif){.mlgtraffic fig-alt="Voiture corail Rhône-Alpes"}
+
+#### Voiture corail Rhône-Alpes
+
+**Fabricant** : Piko
+**Référence** :
+
+:::
+
+::::
+
+### Wagons
+
+:::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/CNC_S7F.gif){.mlgtraffic fig-alt="Wgon plat"}
+
+#### Wagon plat
+
+**Fabricant** : Jouef
+**Référence** :
+
+:::
+
+::::
+
+### Automotrices et TGV
+
+:::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/TGVPSE_M_R.gif){.mlgtraffic fig-alt="TGV PSE M1"}
+![](../../images/trains/mlgtraffic/TGVPSE_R1_R.gif){.mlgtraffic fig-alt="TGV PSE R1"}
+![](../../images/trains/mlgtraffic/TGVPSE_R8_L.gif){.mlgtraffic fig-alt="TGV PSE R8"}
+![](../../images/trains/mlgtraffic/TGVPSE_M_L.gif){.mlgtraffic fig-alt="TGV PSE M2"}
+
+#### TGV PSE
+
+**Fabricant** : Jouef
+**Référence** : 
+**Commande** : Analogique
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/TGVPSE_RI_R.gif){.mlgtraffic fig-alt="TGV PSE R2"}
+![](../../images/trains/mlgtraffic/TGVPSE_RI_R.gif){.mlgtraffic fig-alt="TGV PSE R3"}
+![](../../images/trains/mlgtraffic/TGVPSE_Bar_R.gif){.mlgtraffic fig-alt="TGV PSE R4"}
+
+#### Voitures intermédiaires TGV PSE
+
+**Fabricant** : Jouef
+**Référence** : 
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/TGVPSE_RI_L.gif){.mlgtraffic fig-alt="TGV PSE R5"}
+![](../../images/trains/mlgtraffic/TGVPSE_RI_L.gif){.mlgtraffic fig-alt="TGV PSE R6"}
+![](../../images/trains/mlgtraffic/TGVPSE_RI_L.gif){.mlgtraffic fig-alt="TGV PSE R7"}
+
+#### Voitures intermédiaires TGV PSE
+
+**Fabricant** : Jouef
+**Référence** : 
+
+:::
+
+::::
+
+## Ma wish-list
+
+:::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/BB20011_R.gif){.mlgtraffic .nolightbox fig-alt="BB 20011"}
+
+#### BB 20011
+
+**Fabricant** : LS Models
+**Référence** : LS11199
+**Commande** : Analogique
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/BB22200_GC_EVSPI_R.gif){.mlgtraffic .nolightbox fig-alt="BB 22400R"}
+
+#### BB 22400R
+
+**Fabricant** : LS Models
+**Référence** : LS11057
+**Commande** : Analogique
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/CC21000_2S_TN_R.gif){.mlgtraffic .nolightbox fig-alt="CC 21004"}
+
+#### BC 21004
+
+**Fabricant** : LS Models
+**Référence** : LS10338
+**Commande** : Analogique
+
+:::
+
+::::
+
+## En échelle N
+
+

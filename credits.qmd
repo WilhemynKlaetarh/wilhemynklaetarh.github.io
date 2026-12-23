@@ -74,3 +74,4 @@ La carte interactive des réacteurs nucléaires utilise :
 Les droits de leurs auteurs et titulaires
 restent applicables.
 
+- Illustrations ferroviaires — {{< meta mlgtraffic-credit >}}

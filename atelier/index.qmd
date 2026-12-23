@@ -6,6 +6,7 @@ listing:
   - id: projets
     contents:
       - "carte-reacteurs.qmd"
+      - "modelisme/index.qmd"
     type: grid
     grid-columns: 3
     fields: [image, title, description]
@@ -38,3 +39,4 @@ Bienvenue dans mon atelier !
 
 ::: {#realisations}
 :::
+

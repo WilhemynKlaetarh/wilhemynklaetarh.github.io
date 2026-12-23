@@ -10,6 +10,7 @@ listing:
     - "atelier/notes"
     - "creation/articles"
     - "carnet/billets"
+    - "atelier/modelisme/materiel.qmd"
   type: default
   sort: "date-modified desc"
   max-items: 4

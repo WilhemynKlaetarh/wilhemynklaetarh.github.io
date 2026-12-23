@@ -1,0 +1,21 @@
+---
+title: "Modélisme ferroviaire"
+description: "Ma plus ancienne passion"
+lang: fr
+toc: false
+page-layout: full
+---
+
+## Explorer {.section-heading}
+
+:::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .feature-card}
+
+### [Matériel roulant](materiel.qmd)
+
+Ma collection (présente et à venir)
+
+:::
+
+::::

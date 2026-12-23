@@ -272,3 +272,119 @@ main a:not(.btn):hover {
     outline-offset: 3px;
     box-shadow: 0 0 0 3px #ffffff;
 }
+
+.illustration-credit {
+  margin-top: 2rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #dddddd;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* ============================================
+   Modélisme ferroviaire — Matériel roulant
+   ============================================ */
+
+.rolling-stock {
+    border: 1px solid #dddddd;
+    border-radius: 14px;
+    padding: 1.3rem;
+    background-color: white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.rolling-stock img {
+    display: block;
+    margin: 1rem auto 1.5rem auto;
+    max-width: 100%;
+    height: auto;
+    image-rendering: pixelated;
+}
+
+.rolling-stock h3 {
+    color: #008180;
+    font-size: 1.25rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.8rem;
+}
+
+.rolling-stock p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.rolling-stock p:last-child {
+    margin-bottom: 0;
+}
+
+html:lang(en) .rolling-stock h3 {
+    color: #003366;
+}
+
+/* ============================================
+   Modélisme — Galerie photographique
+   ============================================ */
+
+.rolling-stock {
+    position: relative;
+    transition: box-shadow 0.2s ease;
+}
+
+/* Masquer les photographies supplémentaires */
+
+.stock-gallery > :not(:first-child) {
+    display: none;
+}
+
+.stock-gallery,
+.stock-gallery p {
+    position: static;
+    margin: 0;
+    padding: 0;
+}
+
+/* Masquer la première photographie,
+   tout en conservant son lien */
+
+.rolling-stock .stock-gallery img {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    opacity: 0;
+}
+
+/* Étendre le lien à toute la carte */
+
+.rolling-stock .stock-gallery a {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    cursor: zoom-in;
+    border-radius: 14px;
+}
+
+/* Effet au survol des cartes avec photos */
+
+.rolling-stock:has(.stock-gallery):hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.13);
+}
+
+/* Navigation au clavier */
+
+.rolling-stock .stock-gallery a:focus-visible {
+    outline: 3px solid #008180;
+    outline-offset: 3px;
+}
+
+/* Indication de la présence de photos */
+
+.stock-photo-label {
+    color: #008180;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+html:lang(en) .stock-photo-label {
+    color: #003366;
+}

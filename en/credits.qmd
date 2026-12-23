@@ -74,3 +74,4 @@ The interactive nuclear reactor map uses:
 The rights of their respective authors and
 copyright holders remain applicable.
 
+- Railway illustrations — {{< meta mlgtraffic-credit >}}
