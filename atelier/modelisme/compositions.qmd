@@ -1,0 +1,54 @@
+---
+title: "Compositions ferroviaires"
+lang: fr
+toc: true
+page-layout: full
+lightbox: false
+categories:
+  - Ferroviaire
+  - Compositions
+---
+
+[BB 22200]: ../../images/trains/mlgtraffic/BB22200_GC_EVI_R.gif {.mlgtraffic}
+[B11tu]: ../../images/trains/mlgtraffic/VTU_T2BIAuRA_B_R.gif {.mlgtraffic}
+[ABtu]: ../../images/trains/mlgtraffic-adapted/ABtu-2a.png {.mlgtraffic-adapted}
+
+## Valence – Grenoble
+
+### Composition d'essai
+
+```{=html}
+<button type="button" id="retourner-rames"
+        class="btn btn-outline-primary btn-sm"
+        aria-pressed="false">
+  ⇄ Retourner toutes les rames
+</button>
+
+<script>
+document.getElementById("retourner-rames").addEventListener("click", function () {
+
+  for (const ligne of document.querySelectorAll(".rame > p")) {
+
+    for (const img of ligne.querySelectorAll("img[data-autre-vue]")) {
+      const vue = img.getAttribute("src");
+
+      img.setAttribute("src", img.dataset.autreVue);
+      img.dataset.autreVue = vue;
+
+      ligne.prepend(img);
+    }
+
+    ligne.parentElement.scrollLeft = 0;
+  }
+
+  this.setAttribute("aria-pressed", this.classList.toggle("active"));
+});
+</script>
+```
+
+::: {.rame tabindex="0" role="region" aria-label="Composition d'essai"}
+
+![BB 22200] ![B11tu] ![B11tu] ![B11tu] ![ABtu]
+
+:::
+

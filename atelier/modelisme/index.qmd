@@ -18,4 +18,12 @@ Ma collection (présente et à venir)
 
 :::
 
+::: {.g-col-12 .g-col-md-4 .feature-card}
+
+### [Compositions ferroviaires](compositions.qmd)
+
+Observations et reconstitutions de compositions de trains.
+
+:::
+
 ::::

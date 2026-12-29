@@ -1,7 +1,7 @@
 ---
 title: "Mon matériel roulant"
 date: 2026-12-23
-date-modified: 2026-12-23
+date-modified: 2026-12-29
 description: "Présentation de ma collection de matériel roulant."
 categories:
   - Modélisme
@@ -18,18 +18,6 @@ page-layout: full
 
 ::: {.g-col-12 .g-col-md-4 .rolling-stock}
 
-![](../../images/trains/mlgtraffic/BB22200_PC_EVI_R.gif){.mlgtraffic fig-alt="BB 22214"}
-
-#### BB 22214
-
-**Fabricant** : LS Models
-**Référence** :
-**Commande** : Analogique
-
-:::
-
-::: {.g-col-12 .g-col-md-4 .rolling-stock}
-
 ::: {.stock-gallery .photos-by-nc}
 
 ![](../../images/trains/IMG_3973.jpeg){.lightbox group="bb10004" fig-alt="Voir les photos de la BB 10004" loading="lazy"}
@@ -40,8 +28,8 @@ page-layout: full
 
 #### BB 10004
 
-**Fabricant** : LS Models
-**Référence** : 
+**Fabricant** : LS Models\
+**Référence** : LS10488\
 **Commande** : Analogique
 
 :::
@@ -52,8 +40,56 @@ page-layout: full
 
 #### BB 20012
 
-**Fabricant** : LS Models
-**Référence** : 
+**Fabricant** : LS Models\
+**Référence** : LS11198\
+**Commande** : Analogique
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/BB22200_PC_EVI_R.gif){.mlgtraffic fig-alt="BB 22214"}
+
+#### BB 22214
+
+**Fabricant** : LS Models\
+**Référence** : LS10055\
+**Commande** : Analogique
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic-adapted/BB67613.png){.mlgtraffic-adapted fig-alt="BB 67613"}
+
+#### BB 67613
+
+**Fabricant** : REE Modeles\
+**Référence** : MB243\
+**Commande** : Analogique
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic-adapted/CC72084.png){.mlgtraffic-adapted fig-alt="CC 72030 bicentenaire"}
+
+#### CC 72030
+
+**Fabricant** : Jouef\
+**Référence** : HJ2605\
+**Commande** : Analogique
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic-adapted/CC72084.png){.mlgtraffic-adapted fig-alt="CC 72084"}
+
+#### CC 72084
+
+**Fabricant** : Jouef\
+**Référence** : HJ2622\
 **Commande** : Analogique
 
 :::
@@ -67,13 +103,13 @@ page-layout: full
 ::: {.g-col-12 .g-col-md-4 .rolling-stock}
 
 ![](../../images/trains/mlgtraffic/VU_T2BPBAuRA_B5uxh_R.gif){.mlgtraffic fig-alt="Voiture pilote AuRA"}
-![](../../images/trains/ABtu-2a.png){.mlgtraffic-adapted fig-alt="VTU AB AuRA"}
+![](../../images/trains/mlgtraffic-adapted/ABtu-2a.png){.mlgtraffic-adapted fig-alt="VTU AB AuRA"}
 ![](../../images/trains/mlgtraffic/VTU_T2BIAuRA_B_R.gif){.mlgtraffic fig-alt="VTU B AuRA"}
 
 #### Voitures corail AuRA
 
-**Fabricant** : LS Models
-**Référence** :
+**Fabricant** : LS Models\
+**Référence** : LS41232
 
 :::
 
@@ -83,20 +119,43 @@ page-layout: full
 
 #### Voiture croisière
 
-**Fabricant** : R37
-**Référence** :
+**Fabricant** : R37\
+**Référence** : 42300B\
 **Autre** : Éclairage
 
 :::
 
 ::: {.g-col-12 .g-col-md-4 .rolling-stock}
 
-![](../../images/trains/mlgtraffic/VU_N_A9c_R.gif){.mlgtraffic fig-alt="Voiture couchette"}
+![](../../images/trains/mlgtraffic/VU_N_A9c_R.gif){.mlgtraffic fig-alt="Voiture couchette A9cx"}
 
-#### Voiture couchette VU A9c
+#### Voiture couchette VU A9cx
 
-**Fabricant** : REE Model
-**Référence** :
+**Fabricant** : REE Modeles\
+**Référence** : JM034
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/Ambulance_160_R.gif){.mlgtraffic fig-alt="Voiture ambulance"}
+![](../../images/trains/mlgtraffic/VU_N_B11c_R.gif){.mlgtraffic fig-alt="Voiture couchette B10cx"}
+
+#### Voitures ambulance et corail B10cx
+
+**Fabricant** : REE Modeles\
+**Référence** : JM048
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/VU_NN_B11c_R.gif){.mlgtraffic fig-alt="Voiture couchette B10cx"}
+
+#### Voitures couchette VU B10cx
+
+**Fabricant** : Mougel\
+**Référence** : 1012
 
 :::
 
@@ -106,8 +165,8 @@ page-layout: full
 
 #### Voiture corail Rhône-Alpes
 
-**Fabricant** : Piko
-**Référence** :
+**Fabricant** : Piko\
+**Référence** : 58600
 
 :::
 
@@ -121,10 +180,32 @@ page-layout: full
 
 ![](../../images/trains/mlgtraffic/CNC_S7F.gif){.mlgtraffic fig-alt="Wgon plat"}
 
-#### Wagon plat
+#### Wagon Castor
 
-**Fabricant** : Jouef
-**Référence** :
+**Fabricant** : Lara Maquettes\
+**Numéro** : 1735
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/CNC_S7F.gif){.mlgtraffic fig-alt="Wgon plat"}
+
+#### Wagon type S68 SNCF
+
+**Fabricant** : Jouef\
+**Référence** : HJ6278
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .rolling-stock}
+
+![](../../images/trains/mlgtraffic/CNC_S7F.gif){.mlgtraffic fig-alt="Wgon plat"}
+
+#### Wagon type S7B Touax
+
+**Fabricant** : Jouef\
+**Référence** : HJ6261
 
 :::
 
@@ -137,41 +218,41 @@ page-layout: full
 ::: {.g-col-12 .g-col-md-4 .rolling-stock}
 
 ![](../../images/trains/mlgtraffic/TGVPSE_M_R.gif){.mlgtraffic fig-alt="TGV PSE M1"}
-![](../../images/trains/mlgtraffic/TGVPSE_R1_R.gif){.mlgtraffic fig-alt="TGV PSE R1"}
-![](../../images/trains/mlgtraffic/TGVPSE_R8_L.gif){.mlgtraffic fig-alt="TGV PSE R8"}
+![](../../images/trains/mlgtraffic-adapted/TGVPSE_R1_R.png){.mlgtraffic-adapted fig-alt="TGV PSE R1"}
+![](../../images/trains/mlgtraffic-adapted/TGVPSE_R8_L.png){.mlgtraffic-adapted fig-alt="TGV PSE R8"}
 ![](../../images/trains/mlgtraffic/TGVPSE_M_L.gif){.mlgtraffic fig-alt="TGV PSE M2"}
 
-#### TGV PSE
+#### TGV Sud-Est 17
 
-**Fabricant** : Jouef
-**Référence** : 
+**Fabricant** : Jouef\
+**Référence** : HJ2425\
 **Commande** : Analogique
 
 :::
 
 ::: {.g-col-12 .g-col-md-4 .rolling-stock}
 
-![](../../images/trains/mlgtraffic/TGVPSE_RI_R.gif){.mlgtraffic fig-alt="TGV PSE R2"}
-![](../../images/trains/mlgtraffic/TGVPSE_RI_R.gif){.mlgtraffic fig-alt="TGV PSE R3"}
-![](../../images/trains/mlgtraffic/TGVPSE_Bar_R.gif){.mlgtraffic fig-alt="TGV PSE R4"}
+![](../../images/trains/mlgtraffic-adapted/TGVPSE_R23_L.png){.mlgtraffic-adapted fig-alt="TGV PSE R2"}
+![](../../images/trains/mlgtraffic-adapted/TGVPSE_R23_L.png){.mlgtraffic-adapted fig-alt="TGV PSE R3"}
+![](../../images/trains/mlgtraffic-adapted/TGVPSE_R4_R.png){.mlgtraffic-adapted fig-alt="TGV PSE R4"}
 
-#### Voitures intermédiaires TGV PSE
+#### Voitures intermédiaires TGV Sud-Est 17
 
-**Fabricant** : Jouef
-**Référence** : 
+**Fabricant** : Jouef\
+**Référence** : HJ3014
 
 :::
 
 ::: {.g-col-12 .g-col-md-4 .rolling-stock}
 
-![](../../images/trains/mlgtraffic/TGVPSE_RI_L.gif){.mlgtraffic fig-alt="TGV PSE R5"}
-![](../../images/trains/mlgtraffic/TGVPSE_RI_L.gif){.mlgtraffic fig-alt="TGV PSE R6"}
-![](../../images/trains/mlgtraffic/TGVPSE_RI_L.gif){.mlgtraffic fig-alt="TGV PSE R7"}
+![](../../images/trains/mlgtraffic-adapted/TGVPSE_R567_R.png){.mlgtraffic-adapted fig-alt="TGV PSE R5"}
+![](../../images/trains/mlgtraffic-adapted/TGVPSE_R567_R.png){.mlgtraffic-adapted fig-alt="TGV PSE R6"}
+![](../../images/trains/mlgtraffic-adapted/TGVPSE_R567_R.png){.mlgtraffic-adapted fig-alt="TGV PSE R7"}
 
-#### Voitures intermédiaires TGV PSE
+#### Voitures intermédiaires TGV Sud-Est 17
 
-**Fabricant** : Jouef
-**Référence** : 
+**Fabricant** : Jouef\
+**Référence** : HJ3015
 
 :::
 
@@ -187,8 +268,8 @@ page-layout: full
 
 #### BB 20011
 
-**Fabricant** : LS Models
-**Référence** : LS11199
+**Fabricant** : LS Models\
+**Référence** : LS11199\
 **Commande** : Analogique
 
 :::
@@ -199,8 +280,8 @@ page-layout: full
 
 #### BB 22400R
 
-**Fabricant** : LS Models
-**Référence** : LS11057
+**Fabricant** : LS Models\
+**Référence** : LS11057\
 **Commande** : Analogique
 
 :::
@@ -211,8 +292,8 @@ page-layout: full
 
 #### BC 21004
 
-**Fabricant** : LS Models
-**Référence** : LS10338
+**Fabricant** : LS Models\
+**Référence** : LS10338\
 **Commande** : Analogique
 
 :::

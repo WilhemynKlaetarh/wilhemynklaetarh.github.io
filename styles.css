@@ -388,3 +388,42 @@ html:lang(en) .rolling-stock h3 {
 html:lang(en) .stock-photo-label {
     color: #003366;
 }
+
+/* ============================================
+   Ferroviaire — Compositions des trains
+   ============================================ */
+
+.rame {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    margin: 1.5rem 0;
+    padding-bottom: 0.6rem;
+}
+
+.rame > p {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: flex-end;
+    width: max-content;
+    max-width: none;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.rame img {
+    display: block;
+    flex: none;
+    width: auto;
+    max-width: none;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    border: none;
+    image-rendering: pixelated;
+}
